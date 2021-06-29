@@ -13,6 +13,11 @@ This contains the general progress and the roadmap for the Element History Dialo
 * Created the version selection screen UI
 * Impl. the version selection logic with radioButtons and groups
 
+### Week3
+* Created tests for the version selection screen
+* Improved UI for the history screen
+* Current UI for the selection screen
+<img src="https://github.com/zedlabs/ElementHistoryDialog/blob/master/assets/elementHistoryDialog.png" width="200" height="400">
 
 ## Plan/Roadmap
 * Week1 - get ready with the setup for the library and create the parsing implementation, perform API tests and write unit tests
