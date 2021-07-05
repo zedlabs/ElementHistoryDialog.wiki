@@ -19,14 +19,18 @@ This contains the general progress and the roadmap for the Element History Dialo
 * Current UI for the selection screen
 <img src="https://github.com/zedlabs/ElementHistoryDialog/blob/master/assets/elementHistoryDialog.png" width="200" height="400">
 
+### Week4
+* Created the base UI for the comparison screen
+* Created the logic for the comparison screen
+* Implemented changeset fetching
+
 ## Plan/Roadmap
 * Week1 - get ready with the setup for the library and create the parsing implementation, perform API tests and write unit tests
 * Week2,3 - start with the element version selection and details screen, write the UI, logic for the same as well as unit and UI tests 
-* Week4 - create the OSM element comparison screen, add logic for fetching changesets, tests
-* Week5 - Wrap up actual library implementation, write broader UI tests, create sample application
-* Week 6 - Integration with Vespucci
-* Week 7 - Break for Final's
-* Week 8 - 
-* Week 9 - 
+* Week4,5 - create the OSM element comparison screen, add logic for fetching changesets, tests
+* Week 6 - Wrap up actual library implementation, write broader UI tests, create sample application
+* Week 7 - Integration with Vespucci
+* Week 8 - Break for Final's
+* Week 9 -  
 * Final Week - 
    
