@@ -24,6 +24,12 @@ This contains the general progress and the roadmap for the Element History Dialo
 * Created the logic for the comparison screen
 * Implemented changeset fetching
 
+### Week5
+* Created logic for the comparison screen 
+* Added changeSet Details
+* Add basic UI for comparison
+* Fix test cases
+
 ## Plan/Roadmap
 * Week1 - get ready with the setup for the library and create the parsing implementation, perform API tests and write unit tests
 * Week2,3 - start with the element version selection and details screen, write the UI, logic for the same as well as unit and UI tests 
