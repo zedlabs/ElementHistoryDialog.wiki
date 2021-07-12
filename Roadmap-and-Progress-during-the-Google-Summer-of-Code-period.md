@@ -29,6 +29,12 @@ This contains the general progress and the roadmap for the Element History Dialo
 * Added changeSet Details
 * Add basic UI for comparison
 * Fix test cases
+<img src="https://github.com/zedlabs/ElementHistoryDialog/blob/master/assets/comparisonScreen.png" width="200" height="400">
+
+
+
+
+***
 
 ## Plan/Roadmap
 * Week1 - get ready with the setup for the library and create the parsing implementation, perform API tests and write unit tests
