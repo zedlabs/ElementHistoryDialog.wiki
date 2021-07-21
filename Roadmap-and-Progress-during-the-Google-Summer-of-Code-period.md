@@ -31,7 +31,8 @@ This contains the general progress and the roadmap for the Element History Dialo
 * Fix test cases
 <img src="https://github.com/zedlabs/ElementHistoryDialog/blob/master/assets/comparisonScreen.png" width="200" height="400">
 
-
+### Week6
+* Ui testing and improvements
 
 
 ***
