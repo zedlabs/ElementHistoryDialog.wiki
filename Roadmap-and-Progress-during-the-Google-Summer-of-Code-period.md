@@ -34,6 +34,9 @@ This contains the general progress and the roadmap for the Element History Dialo
 ### Week6
 * Ui testing and improvements
 
+### Week7
+* UI improvements
+* Added element specific features
 
 ***
 
