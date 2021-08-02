@@ -38,6 +38,11 @@ This contains the general progress and the roadmap for the Element History Dialo
 * UI improvements
 * Added element specific features
 
+### Week8
+* UI improvements 
+* Bug fixes
+* Improved element specific table data
+* added orientation change support
 ***
 
 ## Plan/Roadmap
